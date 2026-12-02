@@ -1,0 +1,31 @@
+question,reference_answer
+How many bank accounts can I link to BHIM?,You can link up to 5 bank accounts with your BHIM account.
+What do I need to set my UPI PIN for the first time?,You need the last 6 digits and the expiry date of the debit card linked to the bank account.
+I entered the wrong UPI PIN too many times. What now?,You have to wait 24 hours before you can make transactions again.
+What is the maximum amount I can send per day on BHIM?,"Rs. 40,000 per day per bank account, and up to Rs. 40,000 per transaction."
+How much can a new BHIM user send in the first 24 hours?,"A new user can make transactions of up to Rs. 5,000 for the first 24 hours after registering."
+Why do I get a 'Risk Threshold Exceeded' message?,"BHIM allows only 10 financial transactions per day with a total of at most Rs. 40,000; the message appears once you exceed this daily limit."
+My transaction failed but my account was debited. When will I get the money back?,The amount should be reversed to your account within a few working days (T+2 to T+3); you can report it with 'Report Issue' and contact your bank with the transaction ID.
+Can I reverse a payment I sent to the wrong person?,"No. A successful UPI transaction cannot be reversed unless the receiver refunds it; you can contact your bank to raise a complaint or send a collect request, but there is no guarantee."
+Does BHIM work without internet?,Yes. You can dial *99# on any mobile phone to use BHIM's offline features.
+Is BHIM a wallet?,"No. BHIM is a payments app that makes instant bank-to-bank transfers, not a wallet."
+What is a VPA?,"A Virtual Payment Address is a unique identifier, like an email ID, used to send and receive money on UPI."
+How many VPAs can I have on BHIM?,Two: the default mobilenumber@upi and one more that you can create in My Profile.
+What is the maximum amount for a bill payment on BHIM?,"Rs. 20,000 per transaction and Rs. 40,000 per day per bank account."
+Are there charges for paying bills with BHIM Bill Pay?,"No, there are no charges for bill payments via BHIM Bill Pay."
+What is the per-transaction limit for UPI LITE?,Up to Rs. 200 per transaction.
+What is the maximum balance in a UPI LITE account?,"Rs. 2,000 at any time."
+Do I need a UPI PIN to pay with UPI LITE?,"No. UPI LITE payments are processed without a UPI PIN, though an app password or biometric is needed to access it."
+What should I do with UPI LITE before changing my phone?,"Disable UPI LITE on the old phone so that the balance goes back to your bank account, then enable it again on the new device."
+What is the UPI limit for paying for an IPO?,"Rs. 2,00,000 per transaction."
+Which countries can I use UPI Global in through BHIM?,"Singapore, UAE, Nepal, Bhutan, Sri Lanka, Mauritius and France."
+"What MDR applies to merchant UPI payments above ₹2,000?","An MDR of 0.4%, capped at ₹300 per transaction for payments of ₹75,000 and above."
+When does the new UPI MDR take effect?,From 15 October 2026.
+Will I be charged for sending money to my family on UPI?,No. Person-to-person UPI transfers remain free for both payer and receiver.
+"How much MDR does a merchant pay on a ₹3,000 UPI payment?","₹12, which is 0.4% of ₹3,000."
+"What is the MDR for fuel purchases above ₹2,000?",A flat MDR of ₹5 per transaction.
+Can a merchant pass the MDR on to me?,No. Merchants cannot pass MDR charges on to customers; you pay only the posted price.
+Do small street vendors pay MDR on UPI?,"No. Small merchants under the P2PM framework, receiving up to ₹1 lakh a month through UPI QR codes, pay zero MDR."
+Does MDR apply to UPI AutoPay subscriptions?,No. Recurring payments set up as UPI mandates or AutoPay do not carry the prescribed MDR.
+How many UPI transactions happened in August 2026?,"2,451 crore transactions worth ₹29.9 lakh crore."
+What is the MDR on mutual fund payments through UPI?,"0.02% of the transaction value, capped at ₹300."
